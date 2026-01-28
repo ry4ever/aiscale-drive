@@ -1,0 +1,44 @@
+# Ignore files not needed in Railway deployment
+.git/
+.github/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore local data
+gdrive-data/
+*.csv
+*.pdf
+*.xlsx
+*.docx
+data/
+
+# Ignore logs
+*.log
+
+# Ignore development configs
+.env.local
+.env.*.local
+
+# Ignore test files
+test_*.py
+*_test.py
+.pytest_cache/
+
+# Ignore documentation
+*.md
+!README.md
+
+# Ignore cache
+.cache/
+*.cache
